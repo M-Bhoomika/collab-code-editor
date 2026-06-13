@@ -1,4 +1,4 @@
-# Collab Code Editor (Project A)
+# Collab Code Editor
 
 A full-stack, real-time collaborative code editor with JWT authentication, operational transformation (OT), Redis-backed sync, document version history, and an AI assistant powered by RAG indexing over your open file.
 
